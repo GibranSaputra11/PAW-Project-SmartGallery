@@ -127,14 +127,14 @@ Implementasi pengujian otomatis menggunakan **Vitest** dan **Supertest** untuk m
 ### 3. Dokumentasi Hasil Pengujian (Screenshots)
 
 #### Screenshot 1 — Unit Testing
-*(Tampilkan hasil eksekusi unit testing pada terminal)*
-<!-- ![Unit Testing](path/to/screenshot1.png) -->
+<img width="480" height="107" alt="image" src="https://github.com/user-attachments/assets/50f99bbf-2756-4207-8479-ce1d4ab11f7b" />
+
 
 #### Screenshot 2 — Integration Testing
-*(Tampilkan hasil eksekusi integration testing / endpoint API)*
-<!-- ![Integration Testing](path/to/screenshot2.png) -->
+<img width="488" height="153" alt="image" src="https://github.com/user-attachments/assets/71f3713c-929f-4d2f-948b-66a743d0fce7" />
+
 
 #### Screenshot 3 — Code Coverage
-*(Tampilkan laporan coverage Statements, Branches, Functions, dan Lines)*
-<!-- ![Code Coverage](path/to/screenshot3.png) -->
+<img width="696" height="726" alt="image" src="https://github.com/user-attachments/assets/1bed6061-fd32-4e1c-9d36-2b28f83c6a7e" />
+
 
