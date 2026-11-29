@@ -103,3 +103,38 @@ Implementasi fitur Customer Service Otomatis berbasis **Google Gemini API** deng
 - Sinkronisasi variabel view dengan struktur kolom Sequelize (`popular`, `features`, `notIncluded`).
 - Cleanup kode tidak terpakai, konsolidasi import, penamaan variabel konsisten.
 
+---
+
+## 🧪 UPDATE WEEK 11: Unit Testing, Integration Testing, & Code Coverage (Vitest & Supertest)
+
+Implementasi pengujian otomatis menggunakan **Vitest** dan **Supertest** untuk memastikan keandalan komponen aplikasi, controller, service, dan endpoint API **Smart Gallery**:
+
+### 1. Struktur Folder Pengujian (`tests/`)
+- `tests/unit/controllers/`: Unit test untuk controller (adminController, chatController, publicController).
+- `tests/unit/services/`: Unit test untuk service (ai.service).
+- `tests/unit/utils/`: Unit test untuk utility (`response.test.js`).
+- `tests/integration/`: Integration test untuk endpoint API & auth (`api.test.js`, `auth.test.js`, `products.test.js`, `users.test.js`).
+- `tests/fixtures/`: Data dummy untuk pengujian (`users.js`).
+- `tests/setup/`: Konfigurasi environment awal (`test-setup.js`).
+- `vitest.config.js`: Konfigurasi test runner Vitest & V8 coverage.
+
+### 2. Menjalankan Testing
+- Semua test: `npm test` (`vitest run`)
+- Unit test: `npm run test:unit`
+- Integration test: `npm run test:integration`
+- Code coverage: `npm run test:coverage`
+
+### 3. Dokumentasi Hasil Pengujian (Screenshots)
+
+#### Screenshot 1 — Unit Testing
+*(Tampilkan hasil eksekusi unit testing pada terminal)*
+<!-- ![Unit Testing](path/to/screenshot1.png) -->
+
+#### Screenshot 2 — Integration Testing
+*(Tampilkan hasil eksekusi integration testing / endpoint API)*
+<!-- ![Integration Testing](path/to/screenshot2.png) -->
+
+#### Screenshot 3 — Code Coverage
+*(Tampilkan laporan coverage Statements, Branches, Functions, dan Lines)*
+<!-- ![Code Coverage](path/to/screenshot3.png) -->
+
